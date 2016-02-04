@@ -1,10 +1,12 @@
 # Overview
-Combat2016 is a re-imagining of the Atari Classic. Players take control of an armored beast, enter an arena, and try to pelt their foes with in hopes of scoring sweet, sweet victory.
+Combat2016 is a re-imagining of the Atari Classic [Combat](https://en.wikipedia.org/wiki/Combat_(1977_video_game)). Up to four players take control of an armored beast, enter an arena, and try to pelt their foes with in hopes of scoring sweet, sweet victory.
 
 ## Gameplay
-The gameplay should be quick and simple with matches taking a minute or two up to five. The goal of the game is to score more points than your opponents by blowing up them more than they blow you up. 
+The gameplay should be quick and simple with matches taking a minute or two up to five. The goal of the game is to score more points than your opponents by blowing up them more than they blow you up. Players maneuver for position, seek cover, and nab power-ups. 
 
 # Technical
+The game will be made using the [Unreal Engine 4](https://www.unrealengine.com/) version 4.10.x.
+
 ## Screens
 1. Splash
 1. Title 
