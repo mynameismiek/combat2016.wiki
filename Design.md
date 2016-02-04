@@ -1,11 +1,48 @@
 # Overview
 Combat2016 is a re-imagining of the Atari Classic. Players take control of an armored beast, enter an arena, and try to pelt their foes with in hopes of scoring sweet, sweet victory.
 
-# Gameplay
+## Gameplay
+The gameplay should be quick and simple with matches taking a minute or two up to five. The goal of the game is to score more points than your opponents by blowing up them more than they blow you up. 
 
 # Technical
 ## Screens
+1. Splash
+1. Title 
+1. Options
+1. Local Multiplayer
+1. Online Multiplayer
+1. Credits
+1. Game
+1. Pause 
+ 
 ## Controls
+On the PC a mouse+keyboard is supported, but only one, and up to four controllers are supported. On consoles, up to four controllers are supported.
+
+### In Game
+**Mouse+Keyboard**
+* W,A,S,D - base rotation / movement
+* Mouse X/Y - turret rotation / firing direction
+* Left Mouse - fire primary weapon
+* Right Mouse - fire secondary weapon
+* Escape - pause
+
+**Controller**
+* Left Thumbstick - base rotation / movement
+* Right Thumbstick - turret rotation / firing direction
+* Right Trigger - fire primary weapon
+* Left Trigger - fire secondary weapon
+* Start - pause
+
+### In Menu
+**Mouse+Keyboard**
+* Mouse X/Y - navigate menu options
+* Left Mouse - select menu option
+
+**Controller**
+* Left Thumbstick / DPad - navigate menu options
+* A - select menu option
+* B - return to previous menu
+
 ## Mechanics
 
 # Level Design
