@@ -1,1 +1,1 @@
-[mynameismiek](https://github.com/mynameismiek) - Project Lead
+**Project Lead** - [mynameismiek](https://github.com/mynameismiek)
