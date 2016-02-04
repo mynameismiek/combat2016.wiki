@@ -48,19 +48,21 @@ On the PC a mouse+keyboard is supported, but only one, and up to four controller
 ## Mechanics
 Each player starts on a level playing field, same speed, same weapon, same health, etc. Either randomly or through set locations in the level, power ups spawn which can increase health, change/enhance weapons, increase speed, etc. 
 
-# Level Design
-## Themes
-
 # Development
 ## Blueprints 
 ### Interfaces
 ### Actors
 ### Enums
+### UI/Slate
 
 # Graphics
 ## Style
 ## Assets
-* Tank
+### Meshes
+### Textures & Materials
+
+# Level Design
+## Themes
 
 # Audio
 ## Style
