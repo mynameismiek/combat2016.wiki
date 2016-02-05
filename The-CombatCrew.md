@@ -1,2 +1,5 @@
 - **Project Lead** - [mynameismiek](https://github.com/mynameismiek)
 - **Level Design** - drigs
+- **blah** - [TillaTheHun](https://github.com/TillaTheHun0)
+- **blah** - pepper
+- **blah** - notnotbrianmykietka
