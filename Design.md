@@ -27,6 +27,7 @@ On the PC a mouse+keyboard is supported, but only one, and up to four controller
 * Left Mouse - fire primary weapon
 * Right Mouse - fire secondary weapon
 * Escape - pause
+* Tab - show stats
 
 **Controller**
 * Left Thumbstick - base rotation / movement
@@ -34,6 +35,7 @@ On the PC a mouse+keyboard is supported, but only one, and up to four controller
 * Right Trigger - fire primary weapon
 * Left Trigger - fire secondary weapon
 * Start - pause
+* Left Shoulder - show stats
 
 ### In Menu
 **Mouse+Keyboard**
