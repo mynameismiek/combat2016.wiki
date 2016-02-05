@@ -52,6 +52,11 @@ Each player starts on a level playing field, same speed, same weapon, same healt
 ## Blueprints 
 ### Interfaces
 ### Actors
+CombatPawn
+CombatPlayerController
+Pickup
+Cannon
+
 ### Enums
 ### UI/Slate
 
