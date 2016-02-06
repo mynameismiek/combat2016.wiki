@@ -6,6 +6,7 @@ The gameplay should be quick and simple with matches taking a minute or two up t
 
 # Technical
 The game will be made using the [Unreal Engine 4](https://www.unrealengine.com/) version 4.10.x.
+[Blender](https://www.blender.org/) 2.76b is the 3D editor of choice. 
 
 ## Screens
 1. Splash
