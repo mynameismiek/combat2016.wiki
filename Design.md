@@ -54,19 +54,39 @@ Each player starts on a level playing field, same speed, same weapon, same healt
 ## Blueprints 
 ### Interfaces
 ### Actors
-CombatPawn
-CombatPlayerController
-Pickup
-Cannon
+**CombatCamera**
+The camera has a Minimum and a maximum zoom level. So, if all the players are bunched up in one area of the map the camera is zoomed in on the action. But, if they are all at separate corners the camera is zoomed way out. Camera stays in the geometric center of all players. Player Controller/Pawns do not have their own camera. 
+**CombatPawn**
+Tank-like vehicle. It consists of a base, turret, cannon, and two sockets for temporary weapons. It has a turret which can rotate independently of the base. The cannon is attached to the turret and can pitch independently of the tank (might not implement this). 
+**CombatPlayerController**
+The player controller for all of the players. It takes the input from the player and controls the pawn accordingly. 
+**Pickup**
 
 ### Enums
 ### UI/Slate
+**Main Menu**
+- Play Local
+- Play Online
+- Settings
+**Play Local**
+- P1-4 Join
+- Select Map
+- Select Game Mode
+**Play Online**
+- Join Game
+- Create Game
+**Settings**
+- Resolution
+- Sound Volume
+- Music Volume
 
 # Graphics
 ## Style
 ## Assets
 ### Meshes
+- Tank
 ### Textures & Materials
+- Tank
 
 # Level Design
 ## Themes
@@ -74,6 +94,9 @@ Cannon
 # Audio
 ## Style
 ## Assets
+- Cannon Firing
+- Tank Explosion
+- Rocket Firing
 
 # Schedule
 Tracked via [Trello](https://trello.com/b/kLmFBfiz/combat2016).
