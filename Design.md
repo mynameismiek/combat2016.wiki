@@ -100,5 +100,12 @@ The player controller for all of the players. It takes the input from the player
 - Tank Explosion
 - Rocket Firing
 
+# MVP 
+- 1 Level
+- 4 players can join the game
+- Their controls are independent of each other
+- Their health/status are displayed separately 
+- Game ends after 3 minutes
+
 # Schedule
 Tracked via [Trello](https://trello.com/b/kLmFBfiz/combat2016).
